@@ -1,0 +1,3174 @@
+{
+  "checked_on": "2026-11-26",
+  "scope": "Arquitetura civil/residencial, interiores, CAD/BIM, ArchViz e pranchas",
+  "skills": [
+    {
+      "name": "environmental-analysis",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/environmental-analysis/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/environmental-analysis/SKILL.md",
+      "reason": "Analisar clima, sol, ventilação e riscos do terreno antes da implantação.",
+      "requirements": "Exige localização e fontes locais; não substitui levantamento técnico."
+    },
+    {
+      "name": "occupancy-calculator",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/occupancy-calculator/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/occupancy-calculator/SKILL.md",
+      "reason": "Conferir a lotação e os dados que alimentam a análise de circulação e saídas.",
+      "requirements": "Original usa IBC/EUA; manter como referência, sem aplicar fatores automaticamente no Brasil."
+    },
+    {
+      "name": "architecture-knowledge",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/architecture-knowledge/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/architecture-knowledge/SKILL.md",
+      "reason": "Consultar etapas, entregáveis e vocabulário da prática arquitetônica.",
+      "requirements": "Referência profissional dos EUA; adaptar terminologia ao projeto brasileiro."
+    },
+    {
+      "name": "site-visit-report",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/site-visit-report/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/site-visit-report/SKILL.md",
+      "reason": "Registrar visitas com evidências, fotos, observações e pendências.",
+      "requirements": "Distinguir o observado do informado e do inferido."
+    },
+    {
+      "name": "workplan",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/workplan/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/workplan/SKILL.md",
+      "reason": "Organizar etapas e entregas de projetos maiores.",
+      "requirements": "Não altera cronograma contratado sem autorização."
+    },
+    {
+      "name": "spec-writer",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/spec-writer/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/spec-writer/SKILL.md",
+      "reason": "Estruturar especificações de materiais e execução.",
+      "requirements": "Original usa CSI/MasterFormat; não é um memorial ABNT pronto."
+    },
+    {
+      "name": "product-cut-sheet",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/product-cut-sheet/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/product-cut-sheet/SKILL.md",
+      "reason": "Transformar fontes de um produto numa ficha técnica rastreável.",
+      "requirements": "Depende de PDFs/URLs dos produtos; manter limites das fontes."
+    },
+    {
+      "name": "ffe-spec-book",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/ffe-spec-book/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/ffe-spec-book/SKILL.md",
+      "reason": "Reunir mobiliário e acabamentos num caderno de especificações.",
+      "requirements": "Preservar identidade e ordem dos produtos; conferir entregáveis."
+    },
+    {
+      "name": "slide-deck-generator",
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 437,
+      "last_push": "2026-11-25T17:30:18Z",
+      "destination": ".agents/skills/slide-deck-generator/SKILL.md",
+      "reason": "Montar apresentações e pranchas em HTML com organização consistente.",
+      "requirements": "Saída depende das ferramentas disponíveis no agente."
+    },
+    {
+      "name": "archviz",
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/archviz/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 5048,
+      "last_push": "2026-11-06T08:42:41Z",
+      "destination": ".agents/skills/archviz/SKILL.md",
+      "reason": "Planejar visualizações arquitetônicas com escala e câmeras coerentes.",
+      "requirements": "Execução requer Blender e integração compatível."
+    },
+    {
+      "name": "realistic-style",
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/realistic-style/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 5048,
+      "last_push": "2026-11-06T08:42:41Z",
+      "destination": ".agents/skills/realistic-style/SKILL.md",
+      "reason": "Orientar materiais e detalhes visuais para aparência fotorrealista.",
+      "requirements": "Referência de direção de arte; exige modelagem/render para executar."
+    },
+    {
+      "name": "lighting",
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/lighting/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 5048,
+      "last_push": "2026-11-06T08:42:41Z",
+      "destination": ".agents/skills/lighting/SKILL.md",
+      "reason": "Compor luz natural e artificial nas cenas.",
+      "requirements": "Skill de iluminação de render, não cálculo luminotécnico certificado."
+    },
+    {
+      "name": "camera-cinematography",
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/camera-cinematography/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 5048,
+      "last_push": "2026-11-06T08:42:41Z",
+      "destination": ".agents/skills/camera-cinematography/SKILL.md",
+      "reason": "Escolher lentes e enquadramentos sem perder a leitura do edifício.",
+      "requirements": "Manter a câmera da referência quando a tarefa exigir fidelidade."
+    },
+    {
+      "name": "interior-design-expert",
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 278,
+      "last_push": "2026-11-23T02:42:36Z",
+      "destination": ".agents/skills/interior-design-expert/SKILL.md",
+      "reason": "Apoiar layout, circulação, proporções e decisões de interiores.",
+      "requirements": "Verificar medidas reais e requisitos locais."
+    },
+    {
+      "name": "color-theory-palette-harmony-expert",
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 278,
+      "last_push": "2026-11-23T02:42:36Z",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/SKILL.md",
+      "reason": "Selecionar e comparar paletas com critérios perceptivos.",
+      "requirements": "Especialidade original é harmonia cromática de imagens, não especificação técnica de tintas."
+    },
+    {
+      "name": "canvas-design",
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/SKILL.md",
+      "category": "Coleção inicial",
+      "stars": 201028,
+      "last_push": "2026-11-16T14:22:50Z",
+      "destination": ".agents/skills/canvas-design/SKILL.md",
+      "reason": "Diagramar pranchas, painéis e apresentações finais.",
+      "requirements": "Licença Apache-2.0 e licenças OFL das fontes preservadas."
+    },
+    {
+      "name": "cad-drawings",
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 2,
+      "last_push": "2026-11-02T14:27:35Z",
+      "destination": ".agents/skills/cad-drawings/SKILL.md",
+      "reason": "Ler, medir, comparar, editar e plotar desenhos CAD preservando o original.",
+      "requirements": "DXF usa ezdxf; DWG exige conversor ou AutoCAD autorizado, com COM no Windows."
+    },
+    {
+      "name": "ifc",
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "skills/ifc/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 3,
+      "last_push": "2026-09-30T14:36:40Z",
+      "destination": ".agents/skills/ifc/SKILL.md",
+      "reason": "Consultar propriedades, materiais e quantitativos diretamente do modelo IFC.",
+      "requirements": "Requer IfcOpenShell; identificar método, unidades e elementos sem informação."
+    },
+    {
+      "name": "cad2bim",
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 5,
+      "last_push": "2026-07-27T09:30:52Z",
+      "destination": ".agents/skills/cad2bim/SKILL.md",
+      "reason": "Reconstruir plantas DXF/PDF/imagens como modelos BIM com evidências.",
+      "requirements": "Requer modelo com visão, Python e IfcOpenShell; validação mecânica não garante fidelidade visual."
+    },
+    {
+      "name": "ifc-qto-extraction",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/BIM-Analysis/ifc-qto-extraction/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 447,
+      "last_push": "2026-10-19T16:57:53Z",
+      "destination": ".agents/skills/ifc-qto-extraction/SKILL.md",
+      "reason": "Organizar quantitativos do BIM por categoria, nível e tipo para planilhas.",
+      "requirements": "Conversores DDC externos não estão incluídos; conferir unidades e totais antes de uso."
+    },
+    {
+      "name": "rvt-to-ifc",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/CAD-Converters/rvt-to-ifc/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 447,
+      "last_push": "2026-10-19T16:57:53Z",
+      "destination": ".agents/skills/rvt-to-ifc/SKILL.md",
+      "reason": "Descrever um fluxo de conversão de Revit para intercâmbio IFC.",
+      "requirements": "Depende de Windows e RVT2IFCconverter.exe externo; não é conversor nativo embutido."
+    },
+    {
+      "name": "carbon-calculator",
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/Sustainability/carbon-calculator/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 447,
+      "last_push": "2026-10-19T16:57:53Z",
+      "destination": ".agents/skills/carbon-calculator/SKILL.md",
+      "reason": "Comparar o carbono incorporado dos materiais e gerar relatórios.",
+      "requirements": "Fatores de exemplo precisam ser substituídos por dados/EPDs pertinentes ao projeto."
+    },
+    {
+      "name": "environmental-simulation",
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/environmental-simulation/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 238,
+      "last_push": "2026-03-26T05:27:16Z",
+      "destination": ".agents/skills/environmental-simulation/SKILL.md",
+      "reason": "Orientar estudos de insolação, luz natural, vento e conforto térmico.",
+      "requirements": "Requer motores como Ladybug/Honeybee/Radiance/EnergyPlus conforme a análise; não presumir que estejam disponíveis."
+    },
+    {
+      "name": "bim-scripting",
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/bim-scripting/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 238,
+      "last_push": "2026-03-26T05:27:16Z",
+      "destination": ".agents/skills/bim-scripting/SKILL.md",
+      "reason": "Automatizar tarefas arquitetônicas no Revit/Dynamo/pyRevit e intercâmbio BIM.",
+      "requirements": "É automação AEC, não arquitetura de software; execução exige o programa e a integração correspondente."
+    },
+    {
+      "name": "fancy-yard-landscaper",
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/fancy-yard-landscaper/SKILL.md",
+      "category": "Complemento pesquisado",
+      "stars": 278,
+      "last_push": "2026-11-23T02:42:36Z",
+      "destination": ".agents/skills/fancy-yard-landscaper/SKILL.md",
+      "reason": "Planejar paisagismo residencial articulado com a casa e a manutenção.",
+      "requirements": "Adequar espécies, clima e disponibilidade ao Brasil; não reutilizar recomendações de clima estrangeiro sem revisão."
+    }
+  ],
+  "normalizations": [
+    {
+      "path": ".agents/skills/environmental-simulation/SKILL.md",
+      "original_frontmatter": "title: Environmental Simulation\ndescription: Daylight analysis, solar radiation, energy simulation, CFD wind analysis, thermal comfort, acoustic simulation, and the Ladybug Tools ecosystem for performance-driven AEC computational design\nversion: 1.0.0\ntags: [environmental, daylight, solar, energy, CFD, thermal-comfort, acoustic, Ladybug, Honeybee, Radiance, EnergyPlus]\nauto_activate: true\nuser_invocable: true\ninvocation: /environmental-simulation"
+    },
+    {
+      "path": ".agents/skills/bim-scripting/SKILL.md",
+      "original_frontmatter": "title: BIM Scripting\ndescription: Revit API fundamentals, Dynamo for Revit, pyRevit framework, IFC schema and openBIM, model checking, automated documentation, clash detection, and BIM interoperability tools for AEC computational design\nversion: 1.0.0\ntags: [BIM, Revit, Dynamo, pyRevit, IFC, openBIM, model-checking, automation, clash-detection, Speckle, BHoM]\nauto_activate: true\nuser_invocable: true\ninvocation: /bim-scripting"
+    }
+  ],
+  "files": [
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/environmental-analysis/README.md",
+      "destination": ".agents/skills/environmental-analysis/README.md",
+      "original_blob_sha": "29f2b3666f373a9f07b7b532591d9e84c2e52e0b",
+      "size": 364
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/environmental-analysis/SKILL.md",
+      "destination": ".agents/skills/environmental-analysis/SKILL.md",
+      "original_blob_sha": "eed5571c30cb8e939acfe124c83614d4dfbaf463",
+      "size": 10987
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/environmental-analysis/host-contract.json",
+      "destination": ".agents/skills/environmental-analysis/host-contract.json",
+      "original_blob_sha": "f0406fdf73f9b82172c464eea0841dcb72278270",
+      "size": 1729
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/occupancy-calculator/README.md",
+      "destination": ".agents/skills/occupancy-calculator/README.md",
+      "original_blob_sha": "c682aa38dc33bac5fd622656b06c59fe28240010",
+      "size": 377
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/occupancy-calculator/SKILL.md",
+      "destination": ".agents/skills/occupancy-calculator/SKILL.md",
+      "original_blob_sha": "e10a1cc4a26b6f0441418a77af66d990ebef2d77",
+      "size": 6037
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/occupancy-calculator/host-contract.json",
+      "destination": ".agents/skills/occupancy-calculator/host-contract.json",
+      "original_blob_sha": "2feb11bd9de07c3d88ce13f472ce4392e823be80",
+      "size": 1660
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/architecture-knowledge/README.md",
+      "destination": ".agents/skills/architecture-knowledge/README.md",
+      "original_blob_sha": "1a082b8c460389f9db358c69bcce39f9d0a45c1e",
+      "size": 396
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/architecture-knowledge/SKILL.md",
+      "destination": ".agents/skills/architecture-knowledge/SKILL.md",
+      "original_blob_sha": "46fce880193257c5e618f11404ec7acd5a527d49",
+      "size": 3128
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/architecture-knowledge/host-contract.json",
+      "destination": ".agents/skills/architecture-knowledge/host-contract.json",
+      "original_blob_sha": "a4deb8a44c65d623be6ae5b8096f00092d327f74",
+      "size": 1241
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/site-visit-report/README.md",
+      "destination": ".agents/skills/site-visit-report/README.md",
+      "original_blob_sha": "cd09cf44129e6612d7a9bd1d8f28346c618c5a33",
+      "size": 159
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/site-visit-report/SKILL.md",
+      "destination": ".agents/skills/site-visit-report/SKILL.md",
+      "original_blob_sha": "44572cb7cf23fc549fd05ced36bcf90686312f51",
+      "size": 4357
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/site-visit-report/host-contract.json",
+      "destination": ".agents/skills/site-visit-report/host-contract.json",
+      "original_blob_sha": "042101157245cf43296810240c233a40dccec196",
+      "size": 1521
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/site-visit-report/templates/site-visit-report.md",
+      "destination": ".agents/skills/site-visit-report/templates/site-visit-report.md",
+      "original_blob_sha": "3f2340056f1723eccb716c626e4386fa997021b3",
+      "size": 2653
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/workplan/README.md",
+      "destination": ".agents/skills/workplan/README.md",
+      "original_blob_sha": "0e4857c107c63cc1ad172b053ad2586b8577f089",
+      "size": 150
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/workplan/SKILL.md",
+      "destination": ".agents/skills/workplan/SKILL.md",
+      "original_blob_sha": "08e3bea53765ce9db6784656dceff94dbc2a5b08",
+      "size": 4948
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/workplan/host-contract.json",
+      "destination": ".agents/skills/workplan/host-contract.json",
+      "original_blob_sha": "5f581645656edb0a4d6ec6bd38f5e494b81daac7",
+      "size": 1761
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/workplan/templates/plan.md",
+      "destination": ".agents/skills/workplan/templates/plan.md",
+      "original_blob_sha": "9d58c7950a695187703e76a59fc2fc85a7c445e6",
+      "size": 2491
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/spec-writer/README.md",
+      "destination": ".agents/skills/spec-writer/README.md",
+      "original_blob_sha": "7d0b45cbdcfee9d1c2be98c2471e02d76f69647a",
+      "size": 521
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/spec-writer/SKILL.md",
+      "destination": ".agents/skills/spec-writer/SKILL.md",
+      "original_blob_sha": "a2e0f64c75e4eb654fe9ecbeb646388e18bbaae2",
+      "size": 6524
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/spec-writer/host-contract.json",
+      "destination": ".agents/skills/spec-writer/host-contract.json",
+      "original_blob_sha": "296e9c34b30f57e21ec8ddd91bd6246707d1fe32",
+      "size": 1850
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/spec-writer/sample.md",
+      "destination": ".agents/skills/spec-writer/sample.md",
+      "original_blob_sha": "36ca26bbe5d7d223112090d609392ec0829e52eb",
+      "size": 624
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/product-cut-sheet/README.md",
+      "destination": ".agents/skills/product-cut-sheet/README.md",
+      "original_blob_sha": "162933e66b5c2ab864a4eed77a250ee68a947b91",
+      "size": 449
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/product-cut-sheet/SKILL.md",
+      "destination": ".agents/skills/product-cut-sheet/SKILL.md",
+      "original_blob_sha": "5f5d7b8eaa6634de90b4b378efdd8255f99f5a07",
+      "size": 15838
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/product-cut-sheet/host-contract.json",
+      "destination": ".agents/skills/product-cut-sheet/host-contract.json",
+      "original_blob_sha": "2296aca5c0a4198eff9ee41931699ee655344f40",
+      "size": 1598
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/ffe-spec-book/README.md",
+      "destination": ".agents/skills/ffe-spec-book/README.md",
+      "original_blob_sha": "f32ef650c195f190ec7714458b5e9a9d3613b5e6",
+      "size": 504
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/ffe-spec-book/SKILL.md",
+      "destination": ".agents/skills/ffe-spec-book/SKILL.md",
+      "original_blob_sha": "cd454319a2ad4e186356731011910d38abd432fc",
+      "size": 15069
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/ffe-spec-book/host-contract.json",
+      "destination": ".agents/skills/ffe-spec-book/host-contract.json",
+      "original_blob_sha": "3bbed0c8052b12016f83c3baafcba30e1f00fff0",
+      "size": 1579
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/README.md",
+      "destination": ".agents/skills/slide-deck-generator/README.md",
+      "original_blob_sha": "cc9ee5209efa11adbf7697b392c6cd63e550959e",
+      "size": 4643
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/SKILL.md",
+      "destination": ".agents/skills/slide-deck-generator/SKILL.md",
+      "original_blob_sha": "7ae8a6ba938e45f6dbf09e7648b5c942ec12758c",
+      "size": 13388
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/host-contract.json",
+      "destination": ".agents/skills/slide-deck-generator/host-contract.json",
+      "original_blob_sha": "042d28b87a04a5d46694d3ae224f475101548680",
+      "size": 1343
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/html-template.md",
+      "destination": ".agents/skills/slide-deck-generator/html-template.md",
+      "original_blob_sha": "addd84c9b1b12d52751149c27d1a19b4c280f162",
+      "size": 15316
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/image-handling.md",
+      "destination": ".agents/skills/slide-deck-generator/image-handling.md",
+      "original_blob_sha": "8c1bbf30b0c50920c02c276f9ffe9c4012f59004",
+      "size": 1677
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/sample.html",
+      "destination": ".agents/skills/slide-deck-generator/sample.html",
+      "original_blob_sha": "154b65a348f9fdddf5dc6b15407a224d5825e994",
+      "size": 29581
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/slide-deck-generator/slide-types.md",
+      "destination": ".agents/skills/slide-deck-generator/slide-types.md",
+      "original_blob_sha": "7d9551b0a3ef4551fa51a3aa863acc106b2341cb",
+      "size": 8188
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/archviz/SKILL.md",
+      "destination": ".agents/skills/archviz/SKILL.md",
+      "original_blob_sha": "b80e10aa88de54c6276a5b6a146279d0bdf73a1b",
+      "size": 2000
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/archviz/references/archviz-camera.md",
+      "destination": ".agents/skills/archviz/references/archviz-camera.md",
+      "original_blob_sha": "172a3421cf747cebb31b3cd0cc43eb7559622f2f",
+      "size": 127
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/archviz/references/archviz-lighting.md",
+      "destination": ".agents/skills/archviz/references/archviz-lighting.md",
+      "original_blob_sha": "2f8e8a43be558cc12a6403f6c6cceb7adda3b249",
+      "size": 138
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/realistic-style/SKILL.md",
+      "destination": ".agents/skills/realistic-style/SKILL.md",
+      "original_blob_sha": "ebe12c1ce52b0021c3c33e5dfd2f8513bc08f856",
+      "size": 4132
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/realistic-style/references/pbr-values.md",
+      "destination": ".agents/skills/realistic-style/references/pbr-values.md",
+      "original_blob_sha": "6add62d0b11f5272702874c09f05c9f2f1b58c28",
+      "size": 1487
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/realistic-style/references/scan-cleanup.md",
+      "destination": ".agents/skills/realistic-style/references/scan-cleanup.md",
+      "original_blob_sha": "9fa7acf6e440ced05233b6ddf9759a9ecc64b950",
+      "size": 1421
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/lighting/SKILL.md",
+      "destination": ".agents/skills/lighting/SKILL.md",
+      "original_blob_sha": "b3eb0e5d6a8ea286a1f326cece8d2b1f086d7f1d",
+      "size": 3716
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/lighting/references/cinematic-light-rigs.md",
+      "destination": ".agents/skills/lighting/references/cinematic-light-rigs.md",
+      "original_blob_sha": "ede2eea0a60f7ece070da098f6f21f6d71b8f700",
+      "size": 968
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/lighting/references/horror-lighting-setups.md",
+      "destination": ".agents/skills/lighting/references/horror-lighting-setups.md",
+      "original_blob_sha": "d382c32e529c2ea2c9adbb6deeaf4311de6f883d",
+      "size": 1180
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/camera-cinematography/SKILL.md",
+      "destination": ".agents/skills/camera-cinematography/SKILL.md",
+      "original_blob_sha": "9e191a9c378388ef2029fecd9ed19d74cfd83a46",
+      "size": 2673
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/camera-cinematography/references/camera-move-library.md",
+      "destination": ".agents/skills/camera-cinematography/references/camera-move-library.md",
+      "original_blob_sha": "d4ffb1a3e9fce81df0ae93ca0a1a970bab81c039",
+      "size": 355
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/camera-cinematography/references/dof-guide.md",
+      "destination": ".agents/skills/camera-cinematography/references/dof-guide.md",
+      "original_blob_sha": "08cf55de9454ae0607cd4a279f711a4dea9be565",
+      "size": 177
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": ".claude/skills/camera-cinematography/references/lens-and-composition.md",
+      "destination": ".agents/skills/camera-cinematography/references/lens-and-composition.md",
+      "original_blob_sha": "1b07132f72f88edc6db86222b8d759e22810aab2",
+      "size": 326
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/.claude-plugin/plugin.json",
+      "destination": ".agents/skills/interior-design-expert/.claude-plugin/plugin.json",
+      "original_blob_sha": "7e2b7646a2a511e2a32a28e65f4d30f0d52c0a06",
+      "size": 699
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/CHANGELOG.md",
+      "destination": ".agents/skills/interior-design-expert/CHANGELOG.md",
+      "original_blob_sha": "5da79756cba4493ada1f5041dc1f5a74153b1612",
+      "size": 1742
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/SKILL.md",
+      "destination": ".agents/skills/interior-design-expert/SKILL.md",
+      "original_blob_sha": "be48b7245b3482b3f6965137c40a11546f690122",
+      "size": 7834
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/references/color-science.md",
+      "destination": ".agents/skills/interior-design-expert/references/color-science.md",
+      "original_blob_sha": "abb25916ff17353103c8d3dce73cda7dfa42831b",
+      "size": 3415
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/references/lighting-design.md",
+      "destination": ".agents/skills/interior-design-expert/references/lighting-design.md",
+      "original_blob_sha": "1e836784b0104f6e50ab4ffdf8095b078057fad4",
+      "size": 3084
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/references/space-planning.md",
+      "destination": ".agents/skills/interior-design-expert/references/space-planning.md",
+      "original_blob_sha": "ee0af771463259570cadea6bb99f146b5e024cb6",
+      "size": 7004
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/interior-design-expert/references/style-guide.md",
+      "destination": ".agents/skills/interior-design-expert/references/style-guide.md",
+      "original_blob_sha": "2860d3c55f467f02ded7b6a21b5e83159b4340d3",
+      "size": 6680
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/.claude-plugin/plugin.json",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/.claude-plugin/plugin.json",
+      "original_blob_sha": "ade9a9f7b52c80c0f468d14daef9dff1875fb457",
+      "size": 717
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/CHANGELOG.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/CHANGELOG.md",
+      "original_blob_sha": "a03ed5f8d68404d938cc5f340813c9e863f26a9a",
+      "size": 3962
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/SKILL.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/SKILL.md",
+      "original_blob_sha": "90de2c0bb69f713ef0025f447f5ab31c00e8cb59",
+      "size": 9452
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/arrangement-patterns.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/arrangement-patterns.md",
+      "original_blob_sha": "9fa743533c5f852a042c401b5bb85c2d08ab8a05",
+      "size": 11988
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/diversity-algorithms.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/diversity-algorithms.md",
+      "original_blob_sha": "b30d07b5aa52e19b654a0d32dd9ecc3b9dc31405",
+      "size": 8468
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/implementation-guide.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/implementation-guide.md",
+      "original_blob_sha": "36691c9d4e18ebc6a0232e80605e77c801060b6f",
+      "size": 6771
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/optimal-transport.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/optimal-transport.md",
+      "original_blob_sha": "b9a9993ca715f5567634eb5d243d2976ed3f4266",
+      "size": 8217
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/perceptual-color-spaces.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/perceptual-color-spaces.md",
+      "original_blob_sha": "63ca5b826b1b95eba0c7bb13c72eaaef8435d32e",
+      "size": 4318
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/color-theory-palette-harmony-expert/references/temperature-classification.md",
+      "destination": ".agents/skills/color-theory-palette-harmony-expert/references/temperature-classification.md",
+      "original_blob_sha": "87712b7ef4ceed66ffe392a6a6ca6939944e2d98",
+      "size": 8188
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/LICENSE.txt",
+      "destination": ".agents/skills/canvas-design/LICENSE.txt",
+      "original_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "size": 11345
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/SKILL.md",
+      "destination": ".agents/skills/canvas-design/SKILL.md",
+      "original_blob_sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+      "size": 11939
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+      "original_blob_sha": "1dad6ca6de2b041ef35c0f5009239ede4567e1f4",
+      "size": 4373
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+      "original_blob_sha": "fe5409b22e6b22a0ce80c65bdbb333d7d96e7a6a",
+      "size": 165848
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BigShoulders-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BigShoulders-Bold.ttf",
+      "original_blob_sha": "fc5f8fddee4c9e5810b1ab0e518a69acee3d2c50",
+      "size": 94528
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+      "original_blob_sha": "b220280e780d0b52a1efb259f44f332cfa9dcab4",
+      "size": 4397
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BigShoulders-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BigShoulders-Regular.ttf",
+      "original_blob_sha": "de8308ce32f3d6759e491dcdce37f65f538d6ac7",
+      "size": 94396
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+      "original_blob_sha": "1890cb1c226f32e581a9ca30cb06e01f2d251168",
+      "size": 4390
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Boldonse-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Boldonse-Regular.ttf",
+      "original_blob_sha": "43fa30affce39b3649e6e94122fbe17cc5536dd2",
+      "size": 77168
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BricolageGrotesque-Bold.ttf",
+      "original_blob_sha": "f3b1deda1c594859a1f5197644142f73e2a85868",
+      "size": 90952
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+      "original_blob_sha": "fc2b2167c3ccc6fa6f41ab38cb5bde9b3b808769",
+      "size": 4403
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/BricolageGrotesque-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/BricolageGrotesque-Regular.ttf",
+      "original_blob_sha": "0674ae3e4fc8c3f7baa53dbb582dd420ea73f224",
+      "size": 90920
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+      "original_blob_sha": "58730fb4c7b999b46537d613ab629b8e465251ad",
+      "size": 107352
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+      "original_blob_sha": "786a1bd66d38006d94a7cb96db1f93a2f439b08e",
+      "size": 108828
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+      "original_blob_sha": "f976fdc910257e3de8f4b24475963edb81b6ba46",
+      "size": 4394
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+      "original_blob_sha": "f5666b9beb8fb808ee56e78726a5b754e67d1ae7",
+      "size": 106696
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/DMMono-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/DMMono-OFL.txt",
+      "original_blob_sha": "5b17f0c628c0a76ceb057e1b44d0112ab9a63ad2",
+      "size": 4392
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/DMMono-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/DMMono-Regular.ttf",
+      "original_blob_sha": "7efe813da72c7b1c0294cae782e88f262ecb75be",
+      "size": 48852
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+      "original_blob_sha": "490d012017f42bee136a3d3cb0d79ef9c3ba4561",
+      "size": 4410
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+      "original_blob_sha": "8bd91d11773f5b035a9e6b6d1bab2e59b08051e3",
+      "size": 24872
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/GeistMono-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/GeistMono-Bold.ttf",
+      "original_blob_sha": "736ff7c3b1483081322cacc7c64e0995b52d8af6",
+      "size": 78304
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+      "original_blob_sha": "679a685a2343079632b0dd836fecb7cefbea6f0d",
+      "size": 4388
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/GeistMono-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/GeistMono-Regular.ttf",
+      "original_blob_sha": "1a30262ab749ea7a56aedd91410d8be3787db548",
+      "size": 78232
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Gloock-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Gloock-OFL.txt",
+      "original_blob_sha": "363acd33d9e37e60b9941229448244b6a2d22461",
+      "size": 4381
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Gloock-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Gloock-Regular.ttf",
+      "original_blob_sha": "3e58c4e455cc143e9b02d05fdcb054fac62ed7ab",
+      "size": 95156
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+      "original_blob_sha": "247979caeb26c286a33cfd33234188d370c1c0ff",
+      "size": 136008
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+      "original_blob_sha": "e423b74780b16934a073769bd147d46479ceb8b2",
+      "size": 4363
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+      "original_blob_sha": "601ae945ebe1a717ac3ab7ed393288975da83b32",
+      "size": 133796
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+      "original_blob_sha": "78f6e500de7faaec05bbbc60ccfc81083440b1c8",
+      "size": 161000
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+      "original_blob_sha": "369b89d261b2d6d186e46b49a5b1959d9e95b5d4",
+      "size": 169840
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+      "original_blob_sha": "a4d859a77f0e52e36bf699cf55469c31a4664c18",
+      "size": 170004
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+      "original_blob_sha": "35f454ceac6b101ea3f9bed9f57a68a61519b401",
+      "size": 160380
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSans-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSans-Bold.ttf",
+      "original_blob_sha": "f602dcef23bb96d8d2f5c74c595ecf400c5ec722",
+      "size": 68084
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+      "original_blob_sha": "122b27305b6de88f6946bb171c055bd428124fc3",
+      "size": 70004
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSans-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSans-Italic.ttf",
+      "original_blob_sha": "4b98fb8dd753453f6e355a6dd1d4f483961c4017",
+      "size": 69900
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+      "original_blob_sha": "4bb99142f612dfaa0053377934b47e466800b20e",
+      "size": 4403
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSans-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSans-Regular.ttf",
+      "original_blob_sha": "14c6113cdd3abcfa360f8d27bb42034aa91accc0",
+      "size": 68028
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSerif-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSerif-Italic.ttf",
+      "original_blob_sha": "8fa958d9baf94bdf86c45d5340dc2ba171e2eb2c",
+      "size": 70868
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/InstrumentSerif-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/InstrumentSerif-Regular.ttf",
+      "original_blob_sha": "976303184a522174d92bc8d1a82d7960850a94b0",
+      "size": 69312
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Italiana-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Italiana-OFL.txt",
+      "original_blob_sha": "ba8af215bb486cc7f3f9acfa5df895d5ba2d89ae",
+      "size": 4394
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+      "original_blob_sha": "a9b828c0f308eaf07a172cbf2aae823e0f762210",
+      "size": 27184
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+      "original_blob_sha": "1926c804b95bcd44835689b0ddf1ac10d0b7a805",
+      "size": 114828
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+      "original_blob_sha": "5ceee0025da23d2cd5fd14b28569708a8db4db2b",
+      "size": 4399
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+      "original_blob_sha": "436c982ff3209357305892181e61565d1e01d439",
+      "size": 114904
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+      "original_blob_sha": "dffbb3397409ebc91d53f4c4b29b7988c26a49f6",
+      "size": 154308
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+      "original_blob_sha": "4bf91a33951b960e4d579eb2e57cce624e4aec0a",
+      "size": 154488
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Jura-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Jura-OFL.txt",
+      "original_blob_sha": "64ad4c67d29fb44d037a400881c3c7a3d227cacf",
+      "size": 4380
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+      "original_blob_sha": "8c531fa56848a48577f9aa3b3e8051f3682e87f4",
+      "size": 4449
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+      "original_blob_sha": "c1abc2645f623b8ab8d71724df32746b1aa627aa",
+      "size": 147584
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+      "original_blob_sha": "edae21eb689cda1c1a7b7b1a69277b3c01112a4c",
+      "size": 133828
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+      "original_blob_sha": "12dea8c6f5f3af6c7e066b9c6ae5c8b33741e45e",
+      "size": 140332
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+      "original_blob_sha": "e24b69b26b0e14a48fdbb65fd29db51ce1e95aad",
+      "size": 139328
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Lora-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Lora-OFL.txt",
+      "original_blob_sha": "4cf1b950d308edaee72401989e45410ea99e76a4",
+      "size": 4423
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+      "original_blob_sha": "dc751db00dc171fc19737d9da800d7a583bb2c6d",
+      "size": 133888
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/NationalPark-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/NationalPark-Bold.ttf",
+      "original_blob_sha": "f4d7c021b6e0edd88bb152d8cee73154efa086c1",
+      "size": 79208
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+      "original_blob_sha": "f4ec3fba915df6e072b72fed691f1032d440544d",
+      "size": 4399
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/NationalPark-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/NationalPark-Regular.ttf",
+      "original_blob_sha": "e4cbfbf5eb9569b2f0bcfe2f55ea1625123fc14c",
+      "size": 76424
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+      "original_blob_sha": "c81eccdee9a75cebdd400cc39ff5a0bb7bd1eaa3",
+      "size": 4363
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+      "original_blob_sha": "b086bced91e7b587e8cbe5d7e13e3363e18bc812",
+      "size": 32020
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Outfit-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Outfit-Bold.ttf",
+      "original_blob_sha": "f9f2f72afdee8011d61048072576ceee2f95ea60",
+      "size": 55392
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Outfit-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Outfit-OFL.txt",
+      "original_blob_sha": "fd0cb995c0cadfa28394e7f9b88b7e43c783b453",
+      "size": 4389
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Outfit-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Outfit-Regular.ttf",
+      "original_blob_sha": "3939ab246e0736f7283a571a458db274088ed7b6",
+      "size": 54912
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/PixelifySans-Medium.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/PixelifySans-Medium.ttf",
+      "original_blob_sha": "95cd372534b533c9cb7ce35b782f0623ecb4de00",
+      "size": 51072
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+      "original_blob_sha": "b02d1b6767c0cd44a3a3afeddef03778f10e6ad2",
+      "size": 4395
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+      "original_blob_sha": "607bdad3fd41bf7915b74271cd4c67f3319c00e6",
+      "size": 4366
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/PoiretOne-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/PoiretOne-Regular.ttf",
+      "original_blob_sha": "b339511b02ea2c25722c8c975e7018e8efcaa217",
+      "size": 45244
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/RedHatMono-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/RedHatMono-Bold.ttf",
+      "original_blob_sha": "a6e3cf157ad71c0620620c9da48a8c8d0ca26cdf",
+      "size": 34420
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+      "original_blob_sha": "16cf394bb1bd5100686703ebc4a3772a568e0e6a",
+      "size": 4394
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/RedHatMono-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/RedHatMono-Regular.ttf",
+      "original_blob_sha": "3bf6a698bbb3ab2caefdd2cd0456fc08b35ecf1d",
+      "size": 34488
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+      "original_blob_sha": "a1fe7d5fbe4182d1071a23f8a8c46b9766eec81c",
+      "size": 4394
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Silkscreen-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Silkscreen-Regular.ttf",
+      "original_blob_sha": "8abaa7c500d4555073f9e303ec2e5e343d3b8f3f",
+      "size": 31960
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/SmoochSans-Medium.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/SmoochSans-Medium.ttf",
+      "original_blob_sha": "0af9ead07bc2b95a691a63c72d328595b93183a0",
+      "size": 59704
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+      "original_blob_sha": "4c2f033ac0e041f61d88d255c4bb02ee28b6f3cb",
+      "size": 4396
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Tektur-Medium.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Tektur-Medium.ttf",
+      "original_blob_sha": "34fc797195169923bad8e76181d60ae02019fef0",
+      "size": 76248
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Tektur-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Tektur-OFL.txt",
+      "original_blob_sha": "2cad55f1b2d239571560773c92801166cb2be635",
+      "size": 4385
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/Tektur-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/Tektur-Regular.ttf",
+      "original_blob_sha": "f280fba407441453779b16f7021a286219421486",
+      "size": 75604
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+      "original_blob_sha": "5c97989292020632435b96e6622c74b1f1c6e5cd",
+      "size": 191304
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+      "original_blob_sha": "54418b8a6303d1b0cd6b6a206ca3014eba71bc3a",
+      "size": 175772
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+      "original_blob_sha": "40529b68f7784c96872fa7ed9bfb46d72bf699e2",
+      "size": 174280
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+      "original_blob_sha": "070f3416c4767c3396120b5942627f6d3d5bab10",
+      "size": 4397
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+      "original_blob_sha": "d24586cc0336949d49a1c2bf3fb3b306c47b431e",
+      "size": 188916
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+      "original_blob_sha": "f09443cbe4dfca41153edf6f9dd8fd63138a24b3",
+      "size": 4398
+    },
+    {
+      "repo": "anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "source": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+      "destination": ".agents/skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+      "original_blob_sha": "f454fbedd4c8b00833d17fffa1f89acb5149b02c",
+      "size": 105136
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/README.md",
+      "destination": ".agents/corpus/README.md",
+      "original_blob_sha": "17deaefbcafffaffb30a3bea742c84c05dd2dde3",
+      "size": 790
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/capabilities.json",
+      "destination": ".agents/corpus/capabilities.json",
+      "original_blob_sha": "15638e3fbe99dc84726199a0a9a0c5ef8f043eb1",
+      "size": 173451
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/components.json",
+      "destination": ".agents/corpus/components.json",
+      "original_blob_sha": "f845caf0c6568534170608ba5bd55d03abd04423",
+      "size": 196091
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/concepts/README.md",
+      "destination": ".agents/corpus/concepts/README.md",
+      "original_blob_sha": "6b17804853611c23d8933d5adbb430b7dca12e23",
+      "size": 387
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/geographic-applicability.json",
+      "destination": ".agents/corpus/geographic-applicability.json",
+      "original_blob_sha": "730f81bcbde83f153be42cbe9c0cb92523de6da1",
+      "size": 4423
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/host-contracts.json",
+      "destination": ".agents/corpus/host-contracts.json",
+      "original_blob_sha": "a07a7c2f9bc51200355062b64f50fe0f1f212b4c",
+      "size": 11777
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/jurisdictions/catalog.json",
+      "destination": ".agents/corpus/jurisdictions/catalog.json",
+      "original_blob_sha": "89706ba20baa9a73c173bf8ce493babc223f83c3",
+      "size": 640
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/practice-methods/ffe/README.md",
+      "destination": ".agents/corpus/practice-methods/ffe/README.md",
+      "original_blob_sha": "57148dfcc88c37577daa2b459d47b25eb6111921",
+      "size": 5362
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "corpus/sources/catalog.json",
+      "destination": ".agents/corpus/sources/catalog.json",
+      "original_blob_sha": "1acc2974c315f89970cf5189b17cd02ac1b1f83c",
+      "size": 76560
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/architecture.md",
+      "destination": ".agents/docs/architecture.md",
+      "original_blob_sha": "2cd0e15772f2e633de4721ee171b14a5c84264b2",
+      "size": 7060
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/capabilities.md",
+      "destination": ".agents/docs/capabilities.md",
+      "original_blob_sha": "61800faa03864cdd5d0efe141a0248bbfcd8ee60",
+      "size": 21955
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/category-authoring.md",
+      "destination": ".agents/docs/category-authoring.md",
+      "original_blob_sha": "6d55bb15427ea0885598cdbc8ace04981ee73ad0",
+      "size": 4967
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/completion-reporting.md",
+      "destination": ".agents/docs/completion-reporting.md",
+      "original_blob_sha": "6ed61a6ed2a5bfb0c63658c4567c5ca6ec553b2f",
+      "size": 8379
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/data-governance.md",
+      "destination": ".agents/docs/data-governance.md",
+      "original_blob_sha": "ac9f8dc9902f3e93c86e2f2812846f8639404877",
+      "size": 6728
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/as-1-5/ffe-checks.json",
+      "destination": ".agents/docs/evidence/as-1-5/ffe-checks.json",
+      "original_blob_sha": "5a64cfd4f15dd186a2c37eacc172ae218f96c8ff",
+      "size": 4699
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/as-1-5/ffe.md",
+      "destination": ".agents/docs/evidence/as-1-5/ffe.md",
+      "original_blob_sha": "ce04dc181b024e9b6cba72c06a7c3fc543b199c2",
+      "size": 1836
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/as-1-5/foundation-checks.json",
+      "destination": ".agents/docs/evidence/as-1-5/foundation-checks.json",
+      "original_blob_sha": "b47ff38d7e8a4f0943286daaf52e69f64a006992",
+      "size": 6220
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/as-1-5/foundation.md",
+      "destination": ".agents/docs/evidence/as-1-5/foundation.md",
+      "original_blob_sha": "17c963effc198ce21fd228c8a0b08bde35d00e8f",
+      "size": 3692
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/as-1-5/studio.md",
+      "destination": ".agents/docs/evidence/as-1-5/studio.md",
+      "original_blob_sha": "bfda176db0f2cd200ec0817b03ebf170a46e71ac",
+      "size": 5572
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/evidence/source-health/2026-09-05-validation.md",
+      "destination": ".agents/docs/evidence/source-health/2026-09-05-validation.md",
+      "original_blob_sha": "0fd65de92e2e37b694687a690dcb65d0484cd558",
+      "size": 2160
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/firm-deployment.md",
+      "destination": ".agents/docs/firm-deployment.md",
+      "original_blob_sha": "d8425fb8bd2ff47a126872c036690628e3db5dbd",
+      "size": 5006
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/geographic-applicability.md",
+      "destination": ".agents/docs/geographic-applicability.md",
+      "original_blob_sha": "faddb23bfc73224d84452f8d7111e8747c2f78ad",
+      "size": 8888
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/host-adapters.md",
+      "destination": ".agents/docs/host-adapters.md",
+      "original_blob_sha": "6f6557ac9039de6de99c9cbfc65ed1d4cb40fbb8",
+      "size": 6646
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/host-harness-contract.md",
+      "destination": ".agents/docs/host-harness-contract.md",
+      "original_blob_sha": "df04fabea0c3df29e43a1026b3ea39949af5c81d",
+      "size": 21939
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/module-record-routing.md",
+      "destination": ".agents/docs/module-record-routing.md",
+      "original_blob_sha": "3a1287f312465d9c98be3fe5b5073ab970aeecf7",
+      "size": 3934
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/norma-index.md",
+      "destination": ".agents/docs/norma-index.md",
+      "original_blob_sha": "b6a3b3a545de03b3f45b1e64eb95ffc670103522",
+      "size": 1878
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/plans/2026-08-19-001-feat-us-architecture-knowledge-plan.md",
+      "destination": ".agents/docs/plans/2026-08-19-001-feat-us-architecture-knowledge-plan.md",
+      "original_blob_sha": "98cb99d0cd74d65692d515e94ef5e5459ee993d8",
+      "size": 34703
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/plans/commercial-records/design.md",
+      "destination": ".agents/docs/plans/commercial-records/design.md",
+      "original_blob_sha": "a08514d8a29ee9e9ee652f81bb0a068f4503ed76",
+      "size": 20360
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/plans/host-eval/design.md",
+      "destination": ".agents/docs/plans/host-eval/design.md",
+      "original_blob_sha": "2e33961a070cfe8a106e1a65fb4681ef1cd4ad63",
+      "size": 7427
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/practice-clusters.md",
+      "destination": ".agents/docs/practice-clusters.md",
+      "original_blob_sha": "de33b5770c21b4b367451209df6c276cbef6aaf0",
+      "size": 3224
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/release-delivery.md",
+      "destination": ".agents/docs/release-delivery.md",
+      "original_blob_sha": "a31997503c9c8ddd3c7360f59be922bdd043e104",
+      "size": 13319
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/reports/2026-08-27-host-condition-eval.md",
+      "destination": ".agents/docs/reports/2026-08-27-host-condition-eval.md",
+      "original_blob_sha": "2199842a647255ad13f314c58d612e14d93a4f09",
+      "size": 3165
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/reports/v1-4-skill-context-optimization.md",
+      "destination": ".agents/docs/reports/v1-4-skill-context-optimization.md",
+      "original_blob_sha": "ce7b070f98824f53535f09c4dba349d974a9f135",
+      "size": 7106
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/server-json-tools.md",
+      "destination": ".agents/docs/server-json-tools.md",
+      "original_blob_sha": "f10f0b2d82abd0b827c101e43347833099f88753",
+      "size": 7856
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/source-integration-contracts.md",
+      "destination": ".agents/docs/source-integration-contracts.md",
+      "original_blob_sha": "800c1a7e6b54c6c1a6d51a212e3edf21c0efefd1",
+      "size": 3091
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/studio-policy.md",
+      "destination": ".agents/docs/studio-policy.md",
+      "original_blob_sha": "2ee71940d541d8d3843188f11dd7f35071a24c5c",
+      "size": 5766
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "docs/workspace-model.md",
+      "destination": ".agents/docs/workspace-model.md",
+      "original_blob_sha": "a07bc80566e13d4a37679871e5c2975408c41aea",
+      "size": 69022
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/README.md",
+      "destination": ".agents/rules/README.md",
+      "original_blob_sha": "0f2d69574547e417fd658430a0d7a56695898869",
+      "size": 2309
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/code-citations.md",
+      "destination": ".agents/rules/code-citations.md",
+      "original_blob_sha": "95a4de4bda13a66488e42b70e7cb969e2b340c33",
+      "size": 1012
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/csi-formatting.md",
+      "destination": ".agents/rules/csi-formatting.md",
+      "original_blob_sha": "e04728f0054cc2a9a9cf26e4103e69f7f99aba3e",
+      "size": 1101
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/moments.md",
+      "destination": ".agents/rules/moments.md",
+      "original_blob_sha": "f7bbb92052bf0080ab82d4897a937a9fa9df458b",
+      "size": 2667
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/output-formatting.md",
+      "destination": ".agents/rules/output-formatting.md",
+      "original_blob_sha": "156a652918ba67db0b60e4d951eb45ec7594c507",
+      "size": 1790
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/professional-disclaimer.md",
+      "destination": ".agents/rules/professional-disclaimer.md",
+      "original_blob_sha": "87af0f2a60f5881686fd2721e1a99b87b68e690c",
+      "size": 2471
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/terminology.md",
+      "destination": ".agents/rules/terminology.md",
+      "original_blob_sha": "14fd389ab43af5fce7fe32998977605bf78a8a0e",
+      "size": 5705
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/transparency.md",
+      "destination": ".agents/rules/transparency.md",
+      "original_blob_sha": "3817297d3d80a946de558016ba572fc38fd1c5fe",
+      "size": 1044
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "rules/units-and-measurements.md",
+      "destination": ".agents/rules/units-and-measurements.md",
+      "original_blob_sha": "b0a4650a54b99c917508eeefa9d664048151b4e2",
+      "size": 1661
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/README.md",
+      "destination": ".agents/schema/README.md",
+      "original_blob_sha": "592a7b98208fbc069368e7a712635b964e32f3ae",
+      "size": 2806
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/clip-capture.schema.json",
+      "destination": ".agents/schema/clip-capture.schema.json",
+      "original_blob_sha": "606ce3de5ab27c0bcc364e8a8a03ae280db91b17",
+      "size": 5360
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/clip-event.schema.json",
+      "destination": ".agents/schema/clip-event.schema.json",
+      "original_blob_sha": "d7c201fcb328dd617204694923dbd5bcabbc4800",
+      "size": 5847
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/clusters.schema.json",
+      "destination": ".agents/schema/clusters.schema.json",
+      "original_blob_sha": "9ef208228921ef421578c15733dd97be8c4cabef",
+      "size": 2779
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/components.schema.json",
+      "destination": ".agents/schema/components.schema.json",
+      "original_blob_sha": "9a892d9f15f1b90a6c017e8ec20962ac2465e355",
+      "size": 5077
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/csv-conventions.md",
+      "destination": ".agents/schema/csv-conventions.md",
+      "original_blob_sha": "46f4985abbb3b946936aa7b7f27f29a5a042fea7",
+      "size": 3736
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/document-design.schema.json",
+      "destination": ".agents/schema/document-design.schema.json",
+      "original_blob_sha": "c0c7a97b85c5fa0b205999593777556fd2c7c8a5",
+      "size": 3271
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/documents.schema.json",
+      "destination": ".agents/schema/documents.schema.json",
+      "original_blob_sha": "ebb837dafa724a399678916d2357d4771afe9fbb",
+      "size": 5582
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/epd-schema.md",
+      "destination": ".agents/schema/epd-schema.md",
+      "original_blob_sha": "6924b09e97b51557d4f2f510173eeb534a454bab",
+      "size": 2640
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/ffe-audit.schema.json",
+      "destination": ".agents/schema/ffe-audit.schema.json",
+      "original_blob_sha": "eb5b8ec78124f3f972b46e46cb64211199dc6d73",
+      "size": 2334
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/ffe-intake.schema.json",
+      "destination": ".agents/schema/ffe-intake.schema.json",
+      "original_blob_sha": "1540c42e6a32be5076f668f6636e77e42cc7104b",
+      "size": 3502
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/ffe-output-template.schema.json",
+      "destination": ".agents/schema/ffe-output-template.schema.json",
+      "original_blob_sha": "9744f0d5caec12c130f79807130d42a97c72742a",
+      "size": 3280
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/ffe-output.schema.json",
+      "destination": ".agents/schema/ffe-output.schema.json",
+      "original_blob_sha": "41cf28a60797fd564fead1669510edfc56406978",
+      "size": 3373
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/ffe-record.schema.json",
+      "destination": ".agents/schema/ffe-record.schema.json",
+      "original_blob_sha": "ee55cc309efcbe9dfc17fc7b7a917db0ce861a1a",
+      "size": 4949
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/geographic-applicability.schema.json",
+      "destination": ".agents/schema/geographic-applicability.schema.json",
+      "original_blob_sha": "d89f5cd7c4ba749f65c2f2b51b54ee1be1eab13a",
+      "size": 3382
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/host-contracts.schema.json",
+      "destination": ".agents/schema/host-contracts.schema.json",
+      "original_blob_sha": "614374daa8ccf8df5cc995732c1b97b4614508a8",
+      "size": 10261
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/integration-catalog.schema.json",
+      "destination": ".agents/schema/integration-catalog.schema.json",
+      "original_blob_sha": "53165f88fac354d17b67ae7d276bc8a8592fdaf3",
+      "size": 3060
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/jurisdiction-catalog.schema.json",
+      "destination": ".agents/schema/jurisdiction-catalog.schema.json",
+      "original_blob_sha": "4aa661f7c98c1e0f5680230860c22f2e0de76732",
+      "size": 1049
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/lighting-report.schema.json",
+      "destination": ".agents/schema/lighting-report.schema.json",
+      "original_blob_sha": "1a945d4c4b0c1afa9a7f79476d07a7acee9db3b8",
+      "size": 4772
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/product-identity.schema.json",
+      "destination": ".agents/schema/product-identity.schema.json",
+      "original_blob_sha": "7b8a3d5323712543764b5050d0c365c74d645937",
+      "size": 650
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/product-observation.schema.json",
+      "destination": ".agents/schema/product-observation.schema.json",
+      "original_blob_sha": "a0a5f63024b04b9731e5bc64812ee5240f9d76ef",
+      "size": 12652
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/product-observations.md",
+      "destination": ".agents/schema/product-observations.md",
+      "original_blob_sha": "77c0dee97de6d41e8e2358c3cf0e817863a70dff",
+      "size": 11382
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/product-schema.md",
+      "destination": ".agents/schema/product-schema.md",
+      "original_blob_sha": "8a7cf518ea8b9faeee893c75c57078848ba64c6c",
+      "size": 8854
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/sif-crosswalk.md",
+      "destination": ".agents/schema/sif-crosswalk.md",
+      "original_blob_sha": "841c6577713a4e20e6ca6cd7e0f2904e6f6afcdb",
+      "size": 1460
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "schema/source-catalog.schema.json",
+      "destination": ".agents/schema/source-catalog.schema.json",
+      "original_blob_sha": "35fd0325856d24686366a49990f4a1add1000969",
+      "size": 6232
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "skills/project/references/context-resolution.md",
+      "destination": ".agents/skills/project/references/context-resolution.md",
+      "original_blob_sha": "bdbefaed7c93605dc011340fdfd382b37858f1b4",
+      "size": 4450
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/standards/documents/design-system.json",
+      "destination": ".agents/studio/standards/documents/design-system.json",
+      "original_blob_sha": "114e0f78f6835a6c9d47b35cae6c97379942d216",
+      "size": 2402
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/standards/documents/design-system.md",
+      "destination": ".agents/studio/standards/documents/design-system.md",
+      "original_blob_sha": "6953a32008d47fdd2363276898eab486168dce16",
+      "size": 3983
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/templates/documents/product-cut-sheet/manifest.json",
+      "destination": ".agents/studio/templates/documents/product-cut-sheet/manifest.json",
+      "original_blob_sha": "595ad41d688237d988cc7b72dd836bfc94c6d92c",
+      "size": 623
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/templates/documents/product-cut-sheet/template.md",
+      "destination": ".agents/studio/templates/documents/product-cut-sheet/template.md",
+      "original_blob_sha": "eab772ed67b82da1985a7340ad8d4be4009c0acc",
+      "size": 2087
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/templates/documents/spec-book/manifest.json",
+      "destination": ".agents/studio/templates/documents/spec-book/manifest.json",
+      "original_blob_sha": "865dc0af6b53cbb82098925a4f0f873fcfc3817f",
+      "size": 642
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "studio/templates/documents/spec-book/template.md",
+      "destination": ".agents/studio/templates/documents/spec-book/template.md",
+      "original_blob_sha": "fe88cc993309d97e91dc6dfe33d5a856438716b4",
+      "size": 1516
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/integrations/catalog.json",
+      "destination": ".agents/tools/integrations/catalog.json",
+      "original_blob_sha": "834ac41899824c6132644a4a6b9c26a7110c7f67",
+      "size": 1672
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/integrations/source-health.mjs",
+      "destination": ".agents/tools/integrations/source-health.mjs",
+      "original_blob_sha": "afb5c193534c41cb848499364145de111fb2d07f",
+      "size": 10051
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/renderers/README.md",
+      "destination": ".agents/tools/renderers/README.md",
+      "original_blob_sha": "7d485af0976dbeab96eefe3f4d21388a30f0523f",
+      "size": 12981
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/renderers/document-design-contract.md",
+      "destination": ".agents/tools/renderers/document-design-contract.md",
+      "original_blob_sha": "161a7def9eb002756b1bce13c2f40793fed51d3b",
+      "size": 8541
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/renderers/document_contracts.py",
+      "destination": ".agents/tools/renderers/document_contracts.py",
+      "original_blob_sha": "db9b74963c4560ab0dea4d9189dea715693e131e",
+      "size": 9380
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/renderers/ffe-output-contract.md",
+      "destination": ".agents/tools/renderers/ffe-output-contract.md",
+      "original_blob_sha": "f11707e1078549f2d7716820272dc2e65e36d57b",
+      "size": 23571
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/renderers/ffe_outputs.py",
+      "destination": ".agents/tools/renderers/ffe_outputs.py",
+      "original_blob_sha": "bbe08a93c41fe1b306d04e8fa073ab59f22698fd",
+      "size": 24740
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/README.md",
+      "destination": ".agents/tools/transformers/README.md",
+      "original_blob_sha": "de251dfb3ea106fb0b2bdf8e87116f99b761aa06",
+      "size": 2633
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/assistant_preference.py",
+      "destination": ".agents/tools/transformers/assistant_preference.py",
+      "original_blob_sha": "931347c088415cad2bc789bfa249ad624c86607d",
+      "size": 13026
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/delivery_coverage.py",
+      "destination": ".agents/tools/transformers/delivery_coverage.py",
+      "original_blob_sha": "3215d7a20b4f1f41c3e89ed0df28b0c1cf08d680",
+      "size": 4733
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/dimension_values.py",
+      "destination": ".agents/tools/transformers/dimension_values.py",
+      "original_blob_sha": "9579437711aa4461cd38399f3deddb5fb5f7c898",
+      "size": 2438
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/drawing_quantities.py",
+      "destination": ".agents/tools/transformers/drawing_quantities.py",
+      "original_blob_sha": "50bf07a460518ab6df52ddadf7ea2094f4a65a95",
+      "size": 3046
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/evidence-contracts.md",
+      "destination": ".agents/tools/transformers/evidence-contracts.md",
+      "original_blob_sha": "612a8b63751846f90090ec297e6c6cacc11c3625",
+      "size": 26182
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/ffe-intake-contract.md",
+      "destination": ".agents/tools/transformers/ffe-intake-contract.md",
+      "original_blob_sha": "90d4ae9fca321037efe8fc857a5e931b8501f822",
+      "size": 9870
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/ffe_intake.py",
+      "destination": ".agents/tools/transformers/ffe_intake.py",
+      "original_blob_sha": "281ca4c2cd9fd650e3986dfec40808cabb9c8c2f",
+      "size": 9902
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/lighting_report.py",
+      "destination": ".agents/tools/transformers/lighting_report.py",
+      "original_blob_sha": "e297d68e74ea78d1a416d39a0989d4615e51da93",
+      "size": 8714
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/pdf_evidence.py",
+      "destination": ".agents/tools/transformers/pdf_evidence.py",
+      "original_blob_sha": "1f4587e9f3548a704d181f9c048055c2fe2c06ed",
+      "size": 8220
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/product_identity.py",
+      "destination": ".agents/tools/transformers/product_identity.py",
+      "original_blob_sha": "e70843af777b33d466b77b4db267ef7e81019a33",
+      "size": 3054
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/product_observations.py",
+      "destination": ".agents/tools/transformers/product_observations.py",
+      "original_blob_sha": "1f6d48644f5e2ec85c11d2cc368764be374ac2b3",
+      "size": 15070
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/resize-images-contract.md",
+      "destination": ".agents/tools/transformers/resize-images-contract.md",
+      "original_blob_sha": "3f400c3830c6b0c121efc87ce065422492e9ce53",
+      "size": 12421
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/transformers/schedule_reconcile.py",
+      "destination": ".agents/tools/transformers/schedule_reconcile.py",
+      "original_blob_sha": "68368fbfff7b8fd75002e49d8ca61f94cd3efd7c",
+      "size": 2214
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/capabilities.py",
+      "destination": ".agents/tools/validators/capabilities.py",
+      "original_blob_sha": "3d0b72fcbb343e1b6dad879cb2610996575c2578",
+      "size": 7412
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/check-plugin-namespace.py",
+      "destination": ".agents/tools/validators/check-plugin-namespace.py",
+      "original_blob_sha": "ef7590baaa0e87d7661915c51cb9340306e5cebb",
+      "size": 11510
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/ffe-audit-contract.md",
+      "destination": ".agents/tools/validators/ffe-audit-contract.md",
+      "original_blob_sha": "df737cf2c8b0382e7862c5ed087d78f4bcdf190d",
+      "size": 9748
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/ffe_audit.py",
+      "destination": ".agents/tools/validators/ffe_audit.py",
+      "original_blob_sha": "d8c4a49d2df017c71879c5d2eb5ddd34d2f52b4e",
+      "size": 6690
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/geographic_applicability.py",
+      "destination": ".agents/tools/validators/geographic_applicability.py",
+      "original_blob_sha": "8ec9f301b2af200b9f153fff6205b72841fd25c9",
+      "size": 10190
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/host_contracts.py",
+      "destination": ".agents/tools/validators/host_contracts.py",
+      "original_blob_sha": "2e04322aabb81955c6c3a0e7f566f91d15af20ff",
+      "size": 13523
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/validate-categories.py",
+      "destination": ".agents/tools/validators/validate-categories.py",
+      "original_blob_sha": "6e19ca61233538e76396ddd393ea5f37d1af056a",
+      "size": 8127
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/workbook-preservation-contract.md",
+      "destination": ".agents/tools/validators/workbook-preservation-contract.md",
+      "original_blob_sha": "77e8af3c99024957ac2949cdf8e21f79bc4e4071",
+      "size": 12609
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/validators/workbook_preservation.py",
+      "destination": ".agents/tools/validators/workbook_preservation.py",
+      "original_blob_sha": "18e56c8388073b57f995ffba255ee6b0b915e561",
+      "size": 5279
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/clip-log-contract.md",
+      "destination": ".agents/tools/workspace/clip-log-contract.md",
+      "original_blob_sha": "0d39762960de16b3232e38bee6eddca0d17bb3eb",
+      "size": 16052
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/clip_log.py",
+      "destination": ".agents/tools/workspace/clip_log.py",
+      "original_blob_sha": "212cdced032a9ca40ffd6c9bdc406df1ae547f7d",
+      "size": 30996
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/epd-library-contract.md",
+      "destination": ".agents/tools/workspace/epd-library-contract.md",
+      "original_blob_sha": "b877beb4c213d60dbc57b4a4e4058ab48f27f024",
+      "size": 12448
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/ffe-records-contract.md",
+      "destination": ".agents/tools/workspace/ffe-records-contract.md",
+      "original_blob_sha": "244d49237a9d8ce2a5302381cba8f52e78d6a4c0",
+      "size": 18055
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/ffe_records.py",
+      "destination": ".agents/tools/workspace/ffe_records.py",
+      "original_blob_sha": "442fb0d9ff94d08e09e7862f1b75e18cdb81d202",
+      "size": 22488
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/product-library-contract.md",
+      "destination": ".agents/tools/workspace/product-library-contract.md",
+      "original_blob_sha": "51ffae03d4b1ea102c51bea3bb1b54e40f760282",
+      "size": 12900
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "tools/workspace/product_library.py",
+      "destination": ".agents/tools/workspace/product_library.py",
+      "original_blob_sha": "328d7481a4ad4c008a2629278ec8c89165961125",
+      "size": 13548
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "revision": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/AlpacaLabsLLC/LICENSE",
+      "original_blob_sha": "a2f31544b8ce3c1fa39511c9513466fb6bbfaafe",
+      "size": 1073
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "revision": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/arjun988/LICENSE",
+      "original_blob_sha": "576f7bc8a82e02a0d09a6f955612050cf15873a8",
+      "size": 1084
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/curiositech/LICENSE",
+      "original_blob_sha": "5aab38278407d2f04ad46ca76aa6a3fd8b706fc8",
+      "size": 1068
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/SKILL.md",
+      "destination": ".agents/skills/cad-drawings/SKILL.md",
+      "original_blob_sha": "d80aea1607d2f81382d2199af148693ebafaa80d",
+      "size": 23537
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/assets/edit-spec.schema.json",
+      "destination": ".agents/skills/cad-drawings/assets/edit-spec.schema.json",
+      "original_blob_sha": "68271787842a4bdb5500fd524416667678115d4b",
+      "size": 5455
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/assets/output.schema.json",
+      "destination": ".agents/skills/cad-drawings/assets/output.schema.json",
+      "original_blob_sha": "d93de2b2cbc9a700caf0e1c6aaf01742414c5088",
+      "size": 3630
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/CAD_CONVENTIONS.default.md",
+      "destination": ".agents/skills/cad-drawings/references/CAD_CONVENTIONS.default.md",
+      "original_blob_sha": "e87819cd79af6ce6a36dc79ccd49b41956a4d681",
+      "size": 14276
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/backends-and-install.md",
+      "destination": ".agents/skills/cad-drawings/references/backends-and-install.md",
+      "original_blob_sha": "a1d47d580084389ef7e8549c1516100e9f9cb3e7",
+      "size": 9912
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/cad-conventions-template.md",
+      "destination": ".agents/skills/cad-drawings/references/cad-conventions-template.md",
+      "original_blob_sha": "91ffde4856f3e456fb4d5c8d40ca7b75fa9c66fd",
+      "size": 7671
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/com-automation.md",
+      "destination": ".agents/skills/cad-drawings/references/com-automation.md",
+      "original_blob_sha": "c688659d4d13baa91d90507cd6df63624c51089e",
+      "size": 18831
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/drafting-standards.md",
+      "destination": ".agents/skills/cad-drawings/references/drafting-standards.md",
+      "original_blob_sha": "ecf247239ce3e2d718276df21acdce9686e50205",
+      "size": 18828
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/dxf-analysis.md",
+      "destination": ".agents/skills/cad-drawings/references/dxf-analysis.md",
+      "original_blob_sha": "831e4ef6e8fb4761e998a6997d63d66648a39b2b",
+      "size": 7910
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/edit-plans.md",
+      "destination": ".agents/skills/cad-drawings/references/edit-plans.md",
+      "original_blob_sha": "76f6d25b775a4a7b2743b18935f87f645def7f6e",
+      "size": 11290
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/geometry-and-units.md",
+      "destination": ".agents/skills/cad-drawings/references/geometry-and-units.md",
+      "original_blob_sha": "b83f44fed73fddae4c4cc7d594d8649ae33480d6",
+      "size": 16384
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/plotting.md",
+      "destination": ".agents/skills/cad-drawings/references/plotting.md",
+      "original_blob_sha": "f85504df9b2c7635c20b25b46ff1380309281520",
+      "size": 5067
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/references/visual-qa.md",
+      "destination": ".agents/skills/cad-drawings/references/visual-qa.md",
+      "original_blob_sha": "add1691c4ea97c129898dd12f24f6e1b67cdd979",
+      "size": 15216
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cad.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cad.py",
+      "original_blob_sha": "c424dcaa21514f2ebd1974c922e0d3e4501e61fb",
+      "size": 5811
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/API.md",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/API.md",
+      "original_blob_sha": "e619b634e6b3256eedd53fcd6788b1a149c2bc5e",
+      "size": 35989
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/__init__.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/__init__.py",
+      "original_blob_sha": "be2c72e308bb53d2775e073d6ba7f08abee89cf9",
+      "size": 1025
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/acad.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/acad.py",
+      "original_blob_sha": "05a71bd8be75a7b409a6509cf4259b4f6b47fb4b",
+      "size": 77763
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/acad_edit.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/acad_edit.py",
+      "original_blob_sha": "a2114a89b2569cefeaeb2e7a1375c0c7495587d4",
+      "size": 11835
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/cleanup.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/cleanup.py",
+      "original_blob_sha": "25da2623faae0a724e0f509427b728e34fc4ebb2",
+      "size": 15054
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/command.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/command.py",
+      "original_blob_sha": "eeaeedf67f3a42d8a60a3e08b3b94795416f75b5",
+      "size": 805
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/conventions.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/conventions.py",
+      "original_blob_sha": "5daaf3da482ddcea749ffac92e59a65327c8246a",
+      "size": 18776
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/convert.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/convert.py",
+      "original_blob_sha": "7683c072f35199e5a6b9d88c96bf9da34c2d3714",
+      "size": 27683
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/diffing.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/diffing.py",
+      "original_blob_sha": "b85123898dd91b82e43491870168226bb2bba90b",
+      "size": 20734
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/doctor.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/doctor.py",
+      "original_blob_sha": "b1ebfc610b34465ed23f955a48f22ca9ed87d3fe",
+      "size": 2571
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/drawing.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/drawing.py",
+      "original_blob_sha": "54ead0e9ce4f951d739f4639b8cd37df3430a656",
+      "size": 3339
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/drawing_info.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/drawing_info.py",
+      "original_blob_sha": "cc287609813e3f3ca0a970dbba14ddf42c051205",
+      "size": 10721
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/dxf.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/dxf.py",
+      "original_blob_sha": "f0fc10cad73857b1ff85a11a9dca7d0029c938e8",
+      "size": 15958
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/edit.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/edit.py",
+      "original_blob_sha": "7eedc320de9e627fb6580febfdf36a9f88296535",
+      "size": 34441
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/edit_dxf.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/edit_dxf.py",
+      "original_blob_sha": "ff6bdd830de771f82b35275bfbd511104cdc609b",
+      "size": 37252
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/entities.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/entities.py",
+      "original_blob_sha": "6cdc8d0db4eda82d7bb79bb8fdfa8469c1537cec",
+      "size": 15090
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/fingerprint.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/fingerprint.py",
+      "original_blob_sha": "441ebfe626d7c2fce1deb052ba2d48aaa7402029",
+      "size": 5056
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/measure.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/measure.py",
+      "original_blob_sha": "5f74eeaece8d9a4786287bde5a3384083f73885d",
+      "size": 21926
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/plot.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/plot.py",
+      "original_blob_sha": "015d746bf2d2b2bcb94008a217b77ed3e0c49e67",
+      "size": 19028
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/printing.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/printing.py",
+      "original_blob_sha": "2ccaf16a49a22a876e0c292e41ab991108268715",
+      "size": 11436
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/qa.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/qa.py",
+      "original_blob_sha": "d2d4ed5f43514dd3e702ad661bc056ef114a6ed4",
+      "size": 28060
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/register.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/register.py",
+      "original_blob_sha": "f6ea3f78c8fb6f188b05ed2f0e0a66df62b0eed5",
+      "size": 9616
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/render.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/render.py",
+      "original_blob_sha": "e3313b6233a9499e7574b2f60e4c7808ee713931",
+      "size": 34015
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/result.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/result.py",
+      "original_blob_sha": "f89948ebdc6c660d526cff393d7a21ab8104d943",
+      "size": 9130
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/runs.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/runs.py",
+      "original_blob_sha": "885a3d6caf1107750408b69b3a1368eeb8d8432a",
+      "size": 25937
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/search.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/search.py",
+      "original_blob_sha": "d3b409b968ef77e3ffba2fa939c7477bf81565ba",
+      "size": 4785
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/sheet_frame.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/sheet_frame.py",
+      "original_blob_sha": "07d5e97e78d7c274b964a82cb053dc43cb817e8d",
+      "size": 33509
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/util.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/util.py",
+      "original_blob_sha": "ce83ce3662b2b36c7b6a849272072444a1315735",
+      "size": 7112
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/cadlib/viewports.py",
+      "destination": ".agents/skills/cad-drawings/scripts/cadlib/viewports.py",
+      "original_blob_sha": "3abb4fcd6e9933c445806e716f9d0ab437c3384e",
+      "size": 5500
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "skills/cad-drawings/scripts/doctor.py",
+      "destination": ".agents/skills/cad-drawings/scripts/doctor.py",
+      "original_blob_sha": "794b037713c0bb0832912e9ceb38aa1f792e6e19",
+      "size": 36212
+    },
+    {
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "skills/ifc/SKILL.md",
+      "destination": ".agents/skills/ifc/SKILL.md",
+      "original_blob_sha": "84eb9e73c2258b29f5d7523029a82536af2ebc70",
+      "size": 22935
+    },
+    {
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "skills/ifc/editing.md",
+      "destination": ".agents/skills/ifc/editing.md",
+      "original_blob_sha": "e6022d23e21a4c796c6fe6984c6e5363835b2dcb",
+      "size": 3739
+    },
+    {
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "skills/ifc/scripts/ifcs.py",
+      "destination": ".agents/skills/ifc/scripts/ifcs.py",
+      "original_blob_sha": "ed8958a79391893f0f63bfbaed3df9c52dbd47cf",
+      "size": 6237
+    },
+    {
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "skills/ifc/viewer.md",
+      "destination": ".agents/skills/ifc/viewer.md",
+      "original_blob_sha": "d0043bd12ab6b664993b4de72a7094dd54f27049",
+      "size": 3091
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/SKILL.md",
+      "destination": ".agents/skills/cad2bim/SKILL.md",
+      "original_blob_sha": "d74054507905b737f3126fb6d0fd36cc2088a322",
+      "size": 9339
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/agents/openai.yaml",
+      "destination": ".agents/skills/cad2bim/agents/openai.yaml",
+      "original_blob_sha": "f85310b243b514bb135bcea7854dd239022123b6",
+      "size": 315
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/assets/model-spec.template.json",
+      "destination": ".agents/skills/cad2bim/assets/model-spec.template.json",
+      "original_blob_sha": "3d8ecdcbf32af3210b4fc678c443c6ecbc6f50d0",
+      "size": 669
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/cad2bim_runtime/__init__.py",
+      "destination": ".agents/skills/cad2bim/cad2bim_runtime/__init__.py",
+      "original_blob_sha": "ac52a567f3a4990fb7b2b5d1ab1ebd0067e7c981",
+      "size": 215
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/cad2bim_runtime/__main__.py",
+      "destination": ".agents/skills/cad2bim/cad2bim_runtime/__main__.py",
+      "original_blob_sha": "eb53e2f31b2f703ad32ef64b8a41faa3e7d18e08",
+      "size": 48
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/cad2bim_runtime/cli.py",
+      "destination": ".agents/skills/cad2bim/cad2bim_runtime/cli.py",
+      "original_blob_sha": "58b33354468bbc80c36db84e2c55213f4a32b996",
+      "size": 2344
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/cad2bim_runtime/exporter.py",
+      "destination": ".agents/skills/cad2bim/cad2bim_runtime/exporter.py",
+      "original_blob_sha": "79ddccb9306b3edcdd78f720f12bc66bad8e8539",
+      "size": 46313
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/drawing-reading.md",
+      "destination": ".agents/skills/cad2bim/references/drawing-reading.md",
+      "original_blob_sha": "ab126114140664d2e515fbbafa5595779ae2df20",
+      "size": 2154
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/evidence-contract.md",
+      "destination": ".agents/skills/cad2bim/references/evidence-contract.md",
+      "original_blob_sha": "577211f077f8de75f8c66aa62340f5a11111ea99",
+      "size": 1934
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/host-compatibility.md",
+      "destination": ".agents/skills/cad2bim/references/host-compatibility.md",
+      "original_blob_sha": "f251204dd8cf727cd99cf0fa416367595944a98a",
+      "size": 1744
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/ifc-authoring.md",
+      "destination": ".agents/skills/cad2bim/references/ifc-authoring.md",
+      "original_blob_sha": "2d86186aea46cd4356fca706e4445be9972db57f",
+      "size": 2967
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/model-spec-contract.md",
+      "destination": ".agents/skills/cad2bim/references/model-spec-contract.md",
+      "original_blob_sha": "0f4c947d30dcc663b78e2c99d679f99d12dba335",
+      "size": 3796
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/references/visual-review.md",
+      "destination": ".agents/skills/cad2bim/references/visual-review.md",
+      "original_blob_sha": "803a3d57083b688f8f6f0e4738d76ad223c5ead7",
+      "size": 2635
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/scripts/create_job.py",
+      "destination": ".agents/skills/cad2bim/scripts/create_job.py",
+      "original_blob_sha": "90e53fdf495af5fe7425690c7569338792256535",
+      "size": 2068
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/scripts/doctor.py",
+      "destination": ".agents/skills/cad2bim/scripts/doctor.py",
+      "original_blob_sha": "73cff931fc11537bb1ee3ebbb2ceeec4c95cbf36",
+      "size": 5353
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/scripts/export_model.py",
+      "destination": ".agents/skills/cad2bim/scripts/export_model.py",
+      "original_blob_sha": "d9f6407b075e5e89f593e0356f27ed4c6b6dbbac",
+      "size": 361
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/scripts/record_review.py",
+      "destination": ".agents/skills/cad2bim/scripts/record_review.py",
+      "original_blob_sha": "d8689977633d07cfe0c762f5690b4a8932ed34a0",
+      "size": 10753
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": ".agents/skills/cad2bim/scripts/validate_spec.py",
+      "destination": ".agents/skills/cad2bim/scripts/validate_spec.py",
+      "original_blob_sha": "04f0e1e55b9cbe7419d9d8f5356a50b2e1c21382",
+      "size": 17536
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/BIM-Analysis/ifc-qto-extraction/SKILL.md",
+      "destination": ".agents/skills/ifc-qto-extraction/SKILL.md",
+      "original_blob_sha": "877685fc7d19aba15d995bb056246b382ca7c0c6",
+      "size": 20608
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/BIM-Analysis/ifc-qto-extraction/claw.json",
+      "destination": ".agents/skills/ifc-qto-extraction/claw.json",
+      "original_blob_sha": "ec7c80214f9113fe5f6affac9bf4ba360ca813ce",
+      "size": 517
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/BIM-Analysis/ifc-qto-extraction/instructions.md",
+      "destination": ".agents/skills/ifc-qto-extraction/instructions.md",
+      "original_blob_sha": "3c51debaaf06a952b805fbbb608e60ffb75485dc",
+      "size": 1961
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/CAD-Converters/rvt-to-ifc/SKILL.md",
+      "destination": ".agents/skills/rvt-to-ifc/SKILL.md",
+      "original_blob_sha": "3e09dd8574562b59fd0f120e5c3492bf240af0df",
+      "size": 10227
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/CAD-Converters/rvt-to-ifc/claw.json",
+      "destination": ".agents/skills/rvt-to-ifc/claw.json",
+      "original_blob_sha": "cbdc09e715f9923909837780bbed5cb2ceaac9f3",
+      "size": 456
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/CAD-Converters/rvt-to-ifc/instructions.md",
+      "destination": ".agents/skills/rvt-to-ifc/instructions.md",
+      "original_blob_sha": "4d9ddf1046f0405b3e68cd4a48a8f3fa29b0428d",
+      "size": 1367
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/Sustainability/carbon-calculator/SKILL.md",
+      "destination": ".agents/skills/carbon-calculator/SKILL.md",
+      "original_blob_sha": "020a4d267107b8140e10f422dee7ef8012972b1a",
+      "size": 14720
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/Sustainability/carbon-calculator/claw.json",
+      "destination": ".agents/skills/carbon-calculator/claw.json",
+      "original_blob_sha": "d45602524b4942d8074939b67f544d90dee4f86a",
+      "size": 511
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "1_DDC_Toolkit/Sustainability/carbon-calculator/instructions.md",
+      "destination": ".agents/skills/carbon-calculator/instructions.md",
+      "original_blob_sha": "4ef4b1b259d008f6ed3fefeb744ab5e64d836aa6",
+      "size": 1192
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/environmental-simulation/SKILL.md",
+      "destination": ".agents/skills/environmental-simulation/SKILL.md",
+      "original_blob_sha": "bf2910cddaabb930f90a8514a676f1edbe5d24c8",
+      "size": 56533
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/environmental-simulation/references/cfd-basics.md",
+      "destination": ".agents/skills/environmental-simulation/references/cfd-basics.md",
+      "original_blob_sha": "d7be67713e0bed40445e6de1281cd4d3ad289e0b",
+      "size": 36966
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/environmental-simulation/references/daylight-standards.md",
+      "destination": ".agents/skills/environmental-simulation/references/daylight-standards.md",
+      "original_blob_sha": "d85975f255f0a08db24b32afc6dc6880200ea51a",
+      "size": 30435
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/environmental-simulation/references/energy-modeling.md",
+      "destination": ".agents/skills/environmental-simulation/references/energy-modeling.md",
+      "original_blob_sha": "bec229230475753bddeb3d1b939b2a128b707250",
+      "size": 36083
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/bim-scripting/SKILL.md",
+      "destination": ".agents/skills/bim-scripting/SKILL.md",
+      "original_blob_sha": "87443e54bf7bbe4e91f370e21573f4175c1e656f",
+      "size": 44054
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/bim-scripting/references/ifc-schema.md",
+      "destination": ".agents/skills/bim-scripting/references/ifc-schema.md",
+      "original_blob_sha": "d27a80671d6e89ee09876e2edda50bebccc13fee",
+      "size": 36288
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/bim-scripting/references/revit-api-reference.md",
+      "destination": ".agents/skills/bim-scripting/references/revit-api-reference.md",
+      "original_blob_sha": "6d3d84b12feeae66bea5a6dfdaccf941bd299fcc",
+      "size": 32467
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "skills/bim-scripting/templates/bim-automation-spec.md",
+      "destination": ".agents/skills/bim-scripting/templates/bim-automation-spec.md",
+      "original_blob_sha": "95f8a0ebb532a42781255da86ed000a14881e138",
+      "size": 19215
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/fancy-yard-landscaper/.claude-plugin/plugin.json",
+      "destination": ".agents/skills/fancy-yard-landscaper/.claude-plugin/plugin.json",
+      "original_blob_sha": "a40e1d5f74d971cbf0ccaa7ef462a2f51c21345c",
+      "size": 735
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/fancy-yard-landscaper/SKILL.md",
+      "destination": ".agents/skills/fancy-yard-landscaper/SKILL.md",
+      "original_blob_sha": "a6f770fe91cef7c00bc24c96e3e185b43b098268",
+      "size": 14245
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": ".claude/skills/fancy-yard-landscaper/references/privacy-screens.md",
+      "destination": ".agents/skills/fancy-yard-landscaper/references/privacy-screens.md",
+      "original_blob_sha": "6bf937ca2b225fafaf18c1779ff2aba037fd1a52",
+      "size": 12449
+    },
+    {
+      "repo": "numikel/cad-drawings",
+      "revision": "1522c9937bc1451d003b4474136461cf805578db",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/numikel/LICENSE",
+      "original_blob_sha": "b110bcbf42e78a488c21d19d6a41f397035245e1",
+      "size": 1064
+    },
+    {
+      "repo": "nbharathik/ifc-skills",
+      "revision": "5b52282c3e1423dd6172044d504c6fcc3aa0798c",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/nbharathik/LICENSE",
+      "original_blob_sha": "178c2baf606691672d8165a27a23c95d311df307",
+      "size": 1074
+    },
+    {
+      "repo": "alvin528/CAD2BIM",
+      "revision": "4cddc2d24e221f4914ba62a8a0fc447ca51dfb52",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/alvin528/LICENSE",
+      "original_blob_sha": "54cb064507c5f922c9fed29404d69cbc6ce44816",
+      "size": 7793
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/datadrivenconstruction/LICENSE",
+      "original_blob_sha": "6d71218d70ce3dfb902abe124b6e3d7b40414c3c",
+      "size": 1079
+    },
+    {
+      "repo": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+      "revision": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+      "source": "NOTICE.md",
+      "destination": ".agents/licenses/datadrivenconstruction/NOTICE.md",
+      "original_blob_sha": "f3568e76b1ce6b2e3e2ba823d812a8ae36d3b8e1",
+      "size": 4501
+    },
+    {
+      "repo": "Abhinavbwj/Claude-skills-for-Computational-Designers",
+      "revision": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/Abhinavbwj/LICENSE",
+      "original_blob_sha": "a78ca005668823356f7ec6662d2b566de69f3137",
+      "size": 1095
+    },
+    {
+      "repo": "curiositech/some_claude_skills",
+      "revision": "d47e2e5ded912f448b36da6c391be724d3e50496",
+      "source": "LICENSE",
+      "destination": ".agents/licenses/curiositech/LICENSE",
+      "original_blob_sha": "5aab38278407d2f04ad46ca76aa6a3fd8b706fc8",
+      "size": 1068
+    }
+  ]
+}

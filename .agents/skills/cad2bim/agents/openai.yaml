@@ -1,0 +1,5 @@
+interface:
+  display_name: "CAD2BIM"
+  short_description: "Export VLM-authored BIM to IFC, GLB, OBJ, and STL"
+  default_prompt: "Use $cad2bim to inspect this architectural drawing with vision, author only evidence-backed model decisions, and export validated IFC, GLB, OBJ, and STL files."
+  brand_color: "#1741DF"

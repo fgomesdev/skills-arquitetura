@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.2",
+  "status": "draft",
+  "project": {
+    "name": "",
+    "units": "m",
+    "coordinate_notes": ""
+  },
+  "source": {
+    "manifest": "evidence/input-manifest.json",
+    "scale_evidence": [],
+    "limitations": []
+  },
+  "levels": [
+    {
+      "id": "LEVEL-001",
+      "name": "Ground Floor",
+      "elevation": 0.0,
+      "height": null,
+      "claim_state": "assumed",
+      "confidence": "low",
+      "source_refs": [],
+      "assumption": "Replace this placeholder with cited level evidence or an explicit user-approved assumption."
+    }
+  ],
+  "elements": [],
+  "relationships": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}
